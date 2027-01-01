@@ -1,6 +1,6 @@
 {
   "name": "tempa",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "description": "Your company's standards, skills, guardrails and shared context from Tempa in every coding session. Carries the tempa CLI.",
   "mcpServers": {
     "tempa": {
